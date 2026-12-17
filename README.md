@@ -1,5 +1,6 @@
 # My Amazing PCB.
 Im doing this for Hack Club Advent!
+Gerber file are in releases
 
 ## What does it do?
 This is a simple PCB of a buisness card with nfc in it!
