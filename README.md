@@ -1,5 +1,3 @@
-# My Amzzing PCB.
-Im doing this for Hack Club Advent!
 # My Amazing PCB.
 Im doing this for Hack Club Advent!
 
